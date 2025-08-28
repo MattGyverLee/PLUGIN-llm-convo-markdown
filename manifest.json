@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT → Markdown Export",
+  "description": "Export the current ChatGPT conversation to a Markdown file.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Export ChatGPT conversation as Markdown"
+  },
+  "permissions": ["activeTab", "scripting", "contextMenus"],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "export-conversation": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Export ChatGPT conversation as Markdown"
+    }
+  }
+}
